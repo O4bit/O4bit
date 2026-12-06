@@ -9,7 +9,7 @@
   <h1>Hey there, I'm Orbit!</h1>
 
   <p>
-    CEO & Lead Dev <a href="https://github.com/vertronix-systems"><b>@vertronix-systems</b></a> • Kind of a programmer in my spare time.
+    Kind of a programmer in my spare time.
   </p>
 
   <!-- Quick Action Badges -->
@@ -28,9 +28,6 @@
 
   <!-- Overview Stats & Top Languages -->
   <p>
-    <a href="https://github.com/O4bit">
-      <img src="https://github-readme-stats.vercel.app/api?username=O4bit&show_icons=true&theme=github_dark&rank_icon=github" alt="" />
-    </a>
     <a href="https://github.com/O4bit">
       <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=O4bit&layout=compact&theme=github_dark" alt="" />
     </a>
