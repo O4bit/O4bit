@@ -29,10 +29,10 @@
   <!-- Overview Stats & Top Languages -->
   <p>
     <a href="https://github.com/O4bit">
-      <img src="https://github-readme-stats.vercel.app/api?username=O4bit&show_icons=true&theme=github_dark&rank_icon=github" alt="Stats" />
+      <img src="https://github-readme-stats.vercel.app/api?username=O4bit&show_icons=true&theme=github_dark&rank_icon=github" alt="" />
     </a>
     <a href="https://github.com/O4bit">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=O4bit&layout=compact&theme=github_dark" alt="Top Languages" />
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=O4bit&layout=compact&theme=github_dark" alt="" />
     </a>
   </p>
 
