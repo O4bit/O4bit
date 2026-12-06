@@ -22,35 +22,6 @@
 
 </div>
 
-### Featured Projects
-
-<div align="center">
-
-  <p>
-    <a href="https://github.com/O4bit/Project-Asteria">
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=O4bit&repo=Project-Asteria&theme=github_dark" alt="Project Asteria" />
-    </a>
-    <a href="https://github.com/O4bit/NASA-API-Proxy">
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=O4bit&repo=NASA-API-Proxy&theme=github_dark" alt="NASA API Proxy" />
-    </a>
-  </p>
-  <p>
-    <a href="https://github.com/O4bit/StarustAPI">
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=O4bit&repo=StarustAPI&theme=github_dark" alt="StarustAPI" />
-    </a>
-    <a href="https://github.com/O4bit/website">
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=O4bit&repo=website&theme=github_dark" alt="Personal Website" />
-    </a>
-  </p>
-
-  <p>
-    <i>Check out more open-source hardware & firmware at <a href="https://github.com/vertronix-systems">@vertronix-systems</a></i>
-  </p>
-
-</div>
-
----
-
 ### GitHub Analytics
 
 <div align="center">
